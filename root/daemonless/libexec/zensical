@@ -1,3 +1,9 @@
 #!/bin/sh
 cd /config
-exec zensical serve -a 0.0.0.0:8000
+# zensical answers only requests for the address it serves on; behind a proxy
+# it needs the public origin too, or every request is a 400 Bad Request.
+set -- -a 0.0.0.0:8000
+if [ -n "${ZENSICAL_EXTERNAL_ORIGIN}" ]; then
+	set -- "$@" --external-origin "${ZENSICAL_EXTERNAL_ORIGIN}"
+fi
+exec zensical serve "$@"

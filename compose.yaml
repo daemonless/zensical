@@ -17,6 +17,10 @@ x-daemonless:
       PUID: "User ID for the application process"
       PGID: "Group ID for the application process"
       TZ: "Timezone for the container"
+      ZENSICAL_EXTERNAL_ORIGIN:
+        desc: "Public URL the site is reached at through a reverse proxy (e.g. https://docs.example.com). Without it zensical answers 400 Bad Request to any other host name."
+        public_url: true
+        optional: true
     volumes:
       /config: "Configuration directory"
     ports:
@@ -27,13 +31,14 @@ services:
     image: ghcr.io/daemonless/zensical:latest
     container_name: zensical
     restart: unless-stopped
-    
-    
+
+
 
     environment:
       - PUID=1000
       - PGID=1000
       - TZ=UTC
+      - ZENSICAL_EXTERNAL_ORIGIN=
 
     volumes:
       - /path/to/containers/zensical:/config

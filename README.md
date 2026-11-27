@@ -41,6 +41,7 @@ services:
       - PUID=1000  # User ID for the application process
       - PGID=1000  # Group ID for the application process
       - TZ=UTC  # Timezone for the container
+      - ZENSICAL_EXTERNAL_ORIGIN=  # Public URL the site is reached at through a reverse proxy (e.g. https://docs.example.com). Without it zensical answers 400 Bad Request to any other host name.
     volumes:
       - "/containers/zensical:/config"
     ports:
@@ -61,6 +62,7 @@ DIRECTOR_PROJECT=zensical
 PUID=1000
 PGID=1000
 TZ=UTC
+ZENSICAL_EXTERNAL_ORIGIN=
 ```
 
 **appjail-director.yml**:
@@ -83,6 +85,7 @@ services:
         - PUID: !ENV '${PUID}'
         - PGID: !ENV '${PGID}'
         - TZ: !ENV '${TZ}'
+        - ZENSICAL_EXTERNAL_ORIGIN: !ENV '${ZENSICAL_EXTERNAL_ORIGIN}'
     volumes:
       - zensical: /config
 volumes:
@@ -126,6 +129,7 @@ services:
       - PUID=1000
       - PGID=1000
       - TZ=UTC
+      - ZENSICAL_EXTERNAL_ORIGIN=
     volumes:
       - "/containers/zensical:/config"
 ```
@@ -142,6 +146,7 @@ Open `http://<server>:8000` from another machine (the server's own browser can't
 | `PUID` | `1000` | User ID for the application process |
 | `PGID` | `1000` | Group ID for the application process |
 | `TZ` | `UTC` | Timezone for the container |
+| `ZENSICAL_EXTERNAL_ORIGIN` | `` | Public URL the site is reached at through a reverse proxy (e.g. https://docs.example.com). Without it zensical answers 400 Bad Request to any other host name. |
 
 ### Volumes
 
