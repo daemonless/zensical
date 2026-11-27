@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-27T12:16:19Z",
+  "generated": "2026-11-27T23:41:40Z",
   "image": "zensical",
   "tags": {
     "latest-amd64": {
-      "app_version": "0.1.3",
+      "app_version": "0.1.4",
       "arch": "amd64",
-      "generated": "2026-11-27T12:15:30Z",
+      "generated": "2026-11-27T23:40:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -393,12 +393,12 @@
           {
             "name": "zensical",
             "purl": "",
-            "version": "0.1.3"
+            "version": "0.1.4"
           },
           {
             "name": "zensical-ui",
             "purl": "",
-            "version": "0.0.43"
+            "version": "0.0.44"
           }
         ],
         "ruby": [],
