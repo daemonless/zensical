@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-28T00:42:05Z",
+  "generated": "2026-11-28T22:27:52Z",
   "image": "zensical",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.1.4",
       "arch": "aarch64",
-      "generated": "2026-11-28T00:39:40Z",
+      "generated": "2026-11-28T22:25:26Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -421,7 +421,7 @@
     "pkg-aarch64": {
       "app_version": "0.0.67",
       "arch": "aarch64",
-      "generated": "2026-11-28T00:39:44Z",
+      "generated": "2026-11-28T22:25:30Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -668,7 +668,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -922,9 +922,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "0.1.1",
+      "app_version": "0.1.2",
       "arch": "aarch64",
-      "generated": "2026-11-28T00:39:48Z",
+      "generated": "2026-11-28T22:25:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1235,7 +1235,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -1312,7 +1312,7 @@
               "MIT"
             ],
             "name": "py312-zensical",
-            "version": "0.1.1"
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -1399,7 +1399,7 @@
           {
             "name": "zensical",
             "purl": "",
-            "version": "0.1.1"
+            "version": "0.1.2"
           },
           {
             "name": "zensical-ui",
