@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-28T22:27:52Z",
+  "generated": "2026-12-02T17:44:12Z",
   "image": "zensical",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.1.4",
       "arch": "aarch64",
-      "generated": "2026-11-28T22:25:26Z",
+      "generated": "2026-12-02T17:37:25Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -253,6 +253,13 @@
             ],
             "name": "ca_root_nss",
             "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -312,6 +319,13 @@
             "version": "2.9.2"
           },
           {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
+          },
+          {
             "name": "python3",
             "version": "3_4"
           },
@@ -366,11 +380,6 @@
             "version": "8.5.1"
           },
           {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          },
-          {
             "name": "pathspec",
             "purl": "",
             "version": "1.1.1"
@@ -407,21 +416,21 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 46,
+        "freebsd": 48,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 13,
+        "python": 12,
         "ruby": 0,
         "rust": 0,
-        "total": 59
+        "total": 60
       }
     },
     "pkg-aarch64": {
       "app_version": "0.0.67",
       "arch": "aarch64",
-      "generated": "2026-11-28T22:25:30Z",
+      "generated": "2026-12-02T17:37:29Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -669,6 +678,13 @@
             ],
             "name": "ca_root_nss",
             "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -733,6 +749,13 @@
             ],
             "name": "pkg",
             "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -859,11 +882,6 @@
             "version": "3.0.1"
           },
           {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          },
-          {
             "name": "markdown",
             "purl": "",
             "version": "3.10.3"
@@ -910,21 +928,21 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 58,
+        "freebsd": 60,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 13,
+        "python": 12,
         "ruby": 0,
         "rust": 0,
-        "total": 71
+        "total": 72
       }
     },
     "pkg-latest-aarch64": {
       "app_version": "0.1.2",
       "arch": "aarch64",
-      "generated": "2026-11-28T22:25:34Z",
+      "generated": "2026-12-02T17:37:33Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1171,7 +1189,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1236,6 +1261,13 @@
             ],
             "name": "pkg",
             "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -1357,11 +1389,6 @@
             "version": "8.5.0"
           },
           {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          },
-          {
             "name": "markdown",
             "purl": "",
             "version": "3.11.3"
@@ -1413,15 +1440,15 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 58,
+        "freebsd": 60,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 13,
+        "python": 12,
         "ruby": 0,
         "rust": 0,
-        "total": 71
+        "total": 72
       }
     }
   }
