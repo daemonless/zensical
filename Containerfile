@@ -54,7 +54,8 @@ COPY --from=builder /tmp/zensical-version /tmp/zensical-version
 
 # Install the locally-built wheel (pure-Python deps come from PyPI)
 # and scaffold a default project for first-run
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     pkg install -y ${PACKAGES} && \
     python3 -m venv /app/venv && \
     /app/venv/bin/pip install --no-cache-dir /wheels/zensical-*.whl && \
@@ -64,7 +65,7 @@ RUN pkg update && \
     chmod -R a+rX /app && \
     rm -rf /wheels /root/.cache && \
     pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite
 
 # Copy root filesystem
 COPY root/ /
