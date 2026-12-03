@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T17:44:12Z",
+  "generated": "2026-12-03T09:52:24Z",
   "image": "zensical",
   "tags": {
     "latest-aarch64": {
-      "app_version": "0.1.4",
+      "app_version": "0.1.5",
       "arch": "aarch64",
-      "generated": "2026-12-02T17:37:25Z",
+      "generated": "2026-12-03T09:49:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -402,7 +402,7 @@
           {
             "name": "zensical",
             "purl": "",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "name": "zensical-ui",
@@ -430,7 +430,7 @@
     "pkg-aarch64": {
       "app_version": "0.0.67",
       "arch": "aarch64",
-      "generated": "2026-12-02T17:37:29Z",
+      "generated": "2026-12-03T09:49:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -942,7 +942,7 @@
     "pkg-latest-aarch64": {
       "app_version": "0.1.2",
       "arch": "aarch64",
-      "generated": "2026-12-02T17:37:33Z",
+      "generated": "2026-12-03T09:49:48Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
