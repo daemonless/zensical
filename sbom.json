@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T15:33:36Z",
+  "generated": "2026-12-03T10:33:55Z",
   "image": "zensical",
   "tags": {
     "latest-amd64": {
-      "app_version": "0.1.4",
+      "app_version": "0.1.5",
       "arch": "amd64",
-      "generated": "2026-12-02T15:32:56Z",
+      "generated": "2026-12-03T10:32:59Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.10.0_1"
           },
           {
             "licenses": [
@@ -274,7 +274,7 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
@@ -295,7 +295,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.0_1"
           },
           {
             "licenses": [
@@ -334,14 +334,14 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           }
         ],
         "go": [],
@@ -402,7 +402,7 @@
           {
             "name": "zensical",
             "purl": "",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "name": "zensical-ui",
