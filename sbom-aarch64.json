@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T13:13:51Z",
+  "generated": "2026-12-04T16:32:08Z",
   "image": "zensical",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.1.5",
       "arch": "aarch64",
-      "generated": "2026-12-03T13:10:51Z",
+      "generated": "2026-12-04T16:29:02Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -430,7 +430,7 @@
     "pkg-aarch64": {
       "app_version": "0.0.67",
       "arch": "aarch64",
-      "generated": "2026-12-03T13:10:55Z",
+      "generated": "2026-12-04T16:29:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -940,9 +940,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "0.1.2",
+      "app_version": "0.1.3",
       "arch": "aarch64",
-      "generated": "2026-12-03T13:10:59Z",
+      "generated": "2026-12-04T16:29:08Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1203,7 +1203,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.11.0_1"
           },
           {
             "licenses": [
@@ -1211,7 +1211,7 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
@@ -1232,14 +1232,14 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.2"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libyaml",
-            "version": "0.2.5"
+            "version": "0.2.7"
           },
           {
             "licenses": [
@@ -1260,7 +1260,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -1273,22 +1273,23 @@
             "licenses": [
               "BSD3CLAUSE"
             ],
-            "name": "py312-Babel",
-            "version": "2.18.0"
+            "name": "py312-Jinja2",
+            "version": "3.1.6_2"
           },
           {
             "licenses": [
-              "BSD3CLAUSE"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
-            "name": "py312-Jinja2",
-            "version": "3.1.6"
+            "name": "py312-babel",
+            "version": "2.19.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-click",
-            "version": "8.5.0"
+            "version": "8.5.0_1"
           },
           {
             "licenses": [
@@ -1316,21 +1317,21 @@
               "BSD2CLAUSE"
             ],
             "name": "py312-pygments",
-            "version": "2.21.0"
+            "version": "2.21.0_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-pymdown-extensions",
-            "version": "13.1"
+            "version": "13.1.2"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-pyyaml",
-            "version": "6.0.3_1"
+            "version": "6.0.3_2"
           },
           {
             "licenses": [
@@ -1344,28 +1345,28 @@
               "MIT"
             ],
             "name": "py312-zensical",
-            "version": "0.1.2"
+            "version": "0.1.3"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-zensical-ui",
-            "version": "0.0.42"
+            "version": "0.0.43"
           },
           {
             "licenses": [
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           }
         ],
         "go": [],
@@ -1381,7 +1382,7 @@
           {
             "name": "babel",
             "purl": "",
-            "version": "2.18.0"
+            "version": "2.19.0"
           },
           {
             "name": "click",
@@ -1411,7 +1412,7 @@
           {
             "name": "pymdown-extensions",
             "purl": "",
-            "version": "13.1"
+            "version": "13.1.2"
           },
           {
             "name": "pyyaml",
@@ -1426,12 +1427,12 @@
           {
             "name": "zensical",
             "purl": "",
-            "version": "0.1.2"
+            "version": "0.1.3"
           },
           {
             "name": "zensical-ui",
             "purl": "",
-            "version": "0.0.42"
+            "version": "0.0.43"
           }
         ],
         "ruby": [],
