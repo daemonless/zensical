@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T10:33:55Z",
+  "generated": "2026-12-04T11:09:39Z",
   "image": "zensical",
   "tags": {
     "latest-amd64": {
@@ -940,9 +940,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "0.1.3",
+      "app_version": "0.1.4",
       "arch": "amd64",
-      "generated": "2026-12-02T15:26:04Z",
+      "generated": "2026-12-04T11:08:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1345,14 +1345,14 @@
               "MIT"
             ],
             "name": "py312-zensical",
-            "version": "0.1.3"
+            "version": "0.1.4"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-zensical-ui",
-            "version": "0.0.43"
+            "version": "0.0.44"
           },
           {
             "licenses": [
@@ -1427,12 +1427,12 @@
           {
             "name": "zensical",
             "purl": "",
-            "version": "0.1.3"
+            "version": "0.1.4"
           },
           {
             "name": "zensical-ui",
             "purl": "",
-            "version": "0.0.43"
+            "version": "0.0.44"
           }
         ],
         "ruby": [],
