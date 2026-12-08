@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-04T11:09:39Z",
+  "generated": "2026-12-08T20:16:34Z",
   "image": "zensical",
   "tags": {
     "latest-amd64": {
-      "app_version": "0.1.5",
+      "app_version": "0.1.6",
       "arch": "amd64",
-      "generated": "2026-12-03T10:32:59Z",
+      "generated": "2026-12-08T20:15:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -288,7 +288,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -309,7 +309,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -402,12 +402,12 @@
           {
             "name": "zensical",
             "purl": "",
-            "version": "0.1.5"
+            "version": "0.1.6"
           },
           {
             "name": "zensical-ui",
             "purl": "",
-            "version": "0.0.44"
+            "version": "0.0.45"
           }
         ],
         "ruby": [],
