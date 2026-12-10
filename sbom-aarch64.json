@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-08T21:14:04Z",
+  "generated": "2026-12-10T11:49:31Z",
   "image": "zensical",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.1.6",
       "arch": "aarch64",
-      "generated": "2026-12-08T21:11:15Z",
+      "generated": "2026-12-10T11:46:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -430,7 +430,7 @@
     "pkg-aarch64": {
       "app_version": "0.0.67",
       "arch": "aarch64",
-      "generated": "2026-12-08T21:11:19Z",
+      "generated": "2026-12-10T11:46:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -940,9 +940,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "0.1.3",
+      "app_version": "0.1.4",
       "arch": "aarch64",
-      "generated": "2026-12-08T21:11:24Z",
+      "generated": "2026-12-10T11:46:22Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1331,7 +1331,7 @@
               "MIT"
             ],
             "name": "py312-pyyaml",
-            "version": "6.0.3_2"
+            "version": "6.0.4"
           },
           {
             "licenses": [
@@ -1345,14 +1345,14 @@
               "MIT"
             ],
             "name": "py312-zensical",
-            "version": "0.1.3"
+            "version": "0.1.4"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-zensical-ui",
-            "version": "0.0.43"
+            "version": "0.0.44"
           },
           {
             "licenses": [
@@ -1417,7 +1417,7 @@
           {
             "name": "pyyaml",
             "purl": "",
-            "version": "6.0.3"
+            "version": "6.0.4"
           },
           {
             "name": "tomli",
@@ -1427,12 +1427,12 @@
           {
             "name": "zensical",
             "purl": "",
-            "version": "0.1.3"
+            "version": "0.1.4"
           },
           {
             "name": "zensical-ui",
             "purl": "",
-            "version": "0.0.43"
+            "version": "0.0.44"
           }
         ],
         "ruby": [],
