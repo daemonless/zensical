@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T20:16:34Z",
+  "generated": "2026-12-11T00:24:09Z",
   "image": "zensical",
   "tags": {
     "latest-amd64": {
@@ -940,9 +940,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "0.1.4",
+      "app_version": "0.1.5",
       "arch": "amd64",
-      "generated": "2026-12-04T11:08:45Z",
+      "generated": "2026-12-11T00:23:19Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1007,7 +1007,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1126,7 +1126,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1147,7 +1147,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1225,7 +1225,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -1253,7 +1253,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -1331,7 +1331,7 @@
               "MIT"
             ],
             "name": "py312-pyyaml",
-            "version": "6.0.3_2"
+            "version": "6.0.4"
           },
           {
             "licenses": [
@@ -1345,7 +1345,7 @@
               "MIT"
             ],
             "name": "py312-zensical",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -1417,7 +1417,7 @@
           {
             "name": "pyyaml",
             "purl": "",
-            "version": "6.0.3"
+            "version": "6.0.4"
           },
           {
             "name": "tomli",
@@ -1427,7 +1427,7 @@
           {
             "name": "zensical",
             "purl": "",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "name": "zensical-ui",
