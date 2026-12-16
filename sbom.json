@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T15:40:25Z",
+  "generated": "2026-12-16T22:09:19Z",
   "image": "zensical",
   "tags": {
     "latest-amd64": {
@@ -430,7 +430,7 @@
     "pkg-amd64": {
       "app_version": "0.0.67",
       "arch": "amd64",
-      "generated": "2026-12-02T15:24:31Z",
+      "generated": "2026-12-16T22:08:30Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -495,7 +495,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -614,7 +614,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -635,7 +635,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -677,7 +677,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -691,7 +691,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.10.0_1"
           },
           {
             "licenses": [
@@ -699,7 +699,7 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
@@ -713,21 +713,21 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.0_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libyaml",
-            "version": "0.2.5"
+            "version": "0.2.7"
           },
           {
             "licenses": [
@@ -741,7 +741,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -762,21 +762,21 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-Babel",
-            "version": "2.18.0"
+            "version": "2.18.0_1"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-Jinja2",
-            "version": "3.1.6"
+            "version": "3.1.6_1"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-click",
-            "version": "8.3.1"
+            "version": "8.3.1_1"
           },
           {
             "licenses": [
@@ -811,7 +811,7 @@
               "BSD2CLAUSE"
             ],
             "name": "py312-pygments",
-            "version": "2.21.0"
+            "version": "2.21.0_1"
           },
           {
             "licenses": [
@@ -825,7 +825,7 @@
               "MIT"
             ],
             "name": "py312-pyyaml",
-            "version": "6.0.3_1"
+            "version": "6.0.3_2"
           },
           {
             "licenses": [
@@ -846,14 +846,14 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           }
         ],
         "go": [],
