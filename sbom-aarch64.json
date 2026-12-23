@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-18T18:17:08Z",
+  "generated": "2026-12-23T15:27:22Z",
   "image": "zensical",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.1.7",
       "arch": "aarch64",
-      "generated": "2026-12-18T18:13:48Z",
+      "generated": "2026-12-23T15:24:29Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -372,7 +372,7 @@
           {
             "name": "Pygments",
             "purl": "",
-            "version": "2.21.0"
+            "version": "2.21.1"
           },
           {
             "name": "click",
@@ -392,7 +392,7 @@
           {
             "name": "pymdown-extensions",
             "purl": "",
-            "version": "14.0"
+            "version": "14.0.1"
           },
           {
             "name": "tomli",
@@ -430,7 +430,7 @@
     "pkg-aarch64": {
       "app_version": "0.0.67",
       "arch": "aarch64",
-      "generated": "2026-12-18T18:13:52Z",
+      "generated": "2026-12-23T15:24:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -942,7 +942,7 @@
     "pkg-latest-aarch64": {
       "app_version": "0.1.6",
       "arch": "aarch64",
-      "generated": "2026-12-18T18:13:58Z",
+      "generated": "2026-12-23T15:24:39Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
