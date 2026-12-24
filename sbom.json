@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-23T14:08:33Z",
+  "generated": "2026-12-24T15:07:06Z",
   "image": "zensical",
   "tags": {
     "latest-amd64": {
-      "app_version": "0.1.7",
+      "app_version": "0.1.8",
       "arch": "amd64",
-      "generated": "2026-12-17T23:17:54Z",
+      "generated": "2026-12-24T15:06:21Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -372,7 +372,7 @@
           {
             "name": "Pygments",
             "purl": "",
-            "version": "2.21.0"
+            "version": "2.21.1"
           },
           {
             "name": "click",
@@ -392,7 +392,7 @@
           {
             "name": "pymdown-extensions",
             "purl": "",
-            "version": "14.0"
+            "version": "14.0.1"
           },
           {
             "name": "tomli",
@@ -402,12 +402,12 @@
           {
             "name": "zensical",
             "purl": "",
-            "version": "0.1.7"
+            "version": "0.1.8"
           },
           {
             "name": "zensical-ui",
             "purl": "",
-            "version": "0.0.46"
+            "version": "0.0.47"
           }
         ],
         "ruby": [],
