@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24T16:15:00Z",
+  "generated": "2026-12-25T12:49:50Z",
   "image": "zensical",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.1.8",
       "arch": "aarch64",
-      "generated": "2026-12-24T16:12:12Z",
+      "generated": "2026-12-25T12:47:08Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -357,7 +357,7 @@
           {
             "name": "Markdown",
             "purl": "",
-            "version": "3.11.4"
+            "version": "3.11.5"
           },
           {
             "name": "MarkupSafe",
@@ -430,7 +430,7 @@
     "pkg-aarch64": {
       "app_version": "0.0.67",
       "arch": "aarch64",
-      "generated": "2026-12-24T16:12:17Z",
+      "generated": "2026-12-25T12:47:13Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -940,9 +940,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "0.1.6",
+      "app_version": "0.1.6_1",
       "arch": "aarch64",
-      "generated": "2026-12-24T16:12:22Z",
+      "generated": "2026-12-25T12:47:18Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1232,7 +1232,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -1331,7 +1331,7 @@
               "MIT"
             ],
             "name": "py312-pyyaml",
-            "version": "6.0.4"
+            "version": "6.0.5"
           },
           {
             "licenses": [
@@ -1345,7 +1345,7 @@
               "MIT"
             ],
             "name": "py312-zensical",
-            "version": "0.1.6"
+            "version": "0.1.6_1"
           },
           {
             "licenses": [
@@ -1417,7 +1417,7 @@
           {
             "name": "pyyaml",
             "purl": "",
-            "version": "6.0.4"
+            "version": "6.0.5"
           },
           {
             "name": "tomli",
