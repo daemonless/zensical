@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15.1
+ARG BASE_VERSION=15
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS builder
 
 # zensical has a Rust core (maturin/PyO3) and PyPI ships no FreeBSD
@@ -41,7 +41,7 @@ LABEL org.opencontainers.image.title="Zensical" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.vendor="daemonless" \
       org.opencontainers.image.authors="daemonless" \
-      io.daemonless.category="Development" \
+      io.daemonless.category="Productivity & Docs" \
       io.daemonless.port="8000" \
       io.daemonless.arch="${FREEBSD_ARCH}" \
       io.daemonless.pkg-source="upstream" \
