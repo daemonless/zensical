@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-31T11:46:29Z",
+  "generated": "2027-01-01T22:51:10Z",
   "image": "zensical",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.1.8",
       "arch": "aarch64",
-      "generated": "2026-12-31T11:43:40Z",
+      "generated": "2027-01-01T22:48:38Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.0"
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -348,68 +348,7 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "Jinja2",
-            "purl": "",
-            "version": "3.1.6"
-          },
-          {
-            "name": "Markdown",
-            "purl": "",
-            "version": "3.11.5"
-          },
-          {
-            "name": "MarkupSafe",
-            "purl": "",
-            "version": "3.0.4"
-          },
-          {
-            "name": "PyYAML",
-            "purl": "",
-            "version": "6.0.5"
-          },
-          {
-            "name": "Pygments",
-            "purl": "",
-            "version": "2.21.1"
-          },
-          {
-            "name": "click",
-            "purl": "",
-            "version": "8.5.1"
-          },
-          {
-            "name": "pathspec",
-            "purl": "",
-            "version": "1.1.1"
-          },
-          {
-            "name": "pip",
-            "purl": "",
-            "version": "25.0.1"
-          },
-          {
-            "name": "pymdown-extensions",
-            "purl": "",
-            "version": "14.1"
-          },
-          {
-            "name": "tomli",
-            "purl": "",
-            "version": "2.5.0"
-          },
-          {
-            "name": "zensical",
-            "purl": "",
-            "version": "0.1.8"
-          },
-          {
-            "name": "zensical-ui",
-            "purl": "",
-            "version": "0.0.47"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": []
       },
@@ -421,16 +360,16 @@
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 12,
+        "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 60
+        "total": 48
       }
     },
     "pkg-aarch64": {
       "app_version": "0.0.67",
       "arch": "aarch64",
-      "generated": "2026-12-31T11:43:46Z",
+      "generated": "2027-01-01T22:48:43Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -677,7 +616,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.0"
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -860,68 +799,7 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "Jinja2",
-            "purl": "",
-            "version": "3.1.6"
-          },
-          {
-            "name": "babel",
-            "purl": "",
-            "version": "2.18.0"
-          },
-          {
-            "name": "click",
-            "purl": "",
-            "version": "8.3.1"
-          },
-          {
-            "name": "deepmerge",
-            "purl": "",
-            "version": "3.0.1"
-          },
-          {
-            "name": "markdown",
-            "purl": "",
-            "version": "3.10.3"
-          },
-          {
-            "name": "markupsafe",
-            "purl": "",
-            "version": "3.0.3"
-          },
-          {
-            "name": "pathspec",
-            "purl": "",
-            "version": "1.1.1"
-          },
-          {
-            "name": "pygments",
-            "purl": "",
-            "version": "2.21.0"
-          },
-          {
-            "name": "pymdown-extensions",
-            "purl": "",
-            "version": "11.0.2"
-          },
-          {
-            "name": "pyyaml",
-            "purl": "",
-            "version": "6.0.3"
-          },
-          {
-            "name": "tomli",
-            "purl": "",
-            "version": "2.4.1"
-          },
-          {
-            "name": "zensical",
-            "purl": "",
-            "version": "0.0.67"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": []
       },
@@ -933,16 +811,16 @@
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 12,
+        "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 72
+        "total": 60
       }
     },
     "pkg-latest-aarch64": {
       "app_version": "0.1.7",
       "arch": "aarch64",
-      "generated": "2026-12-31T11:43:53Z",
+      "generated": "2027-01-01T22:48:47Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1189,7 +1067,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.0"
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1373,68 +1251,7 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "Jinja2",
-            "purl": "",
-            "version": "3.1.6"
-          },
-          {
-            "name": "babel",
-            "purl": "",
-            "version": "2.19.0"
-          },
-          {
-            "name": "click",
-            "purl": "",
-            "version": "8.5.0"
-          },
-          {
-            "name": "markdown",
-            "purl": "",
-            "version": "3.11.4"
-          },
-          {
-            "name": "markupsafe",
-            "purl": "",
-            "version": "3.0.4"
-          },
-          {
-            "name": "pathspec",
-            "purl": "",
-            "version": "1.1.1"
-          },
-          {
-            "name": "pygments",
-            "purl": "",
-            "version": "2.21.1"
-          },
-          {
-            "name": "pymdown-extensions",
-            "purl": "",
-            "version": "13.1.2"
-          },
-          {
-            "name": "pyyaml",
-            "purl": "",
-            "version": "6.0.5"
-          },
-          {
-            "name": "tomli",
-            "purl": "",
-            "version": "2.5.0"
-          },
-          {
-            "name": "zensical",
-            "purl": "",
-            "version": "0.1.7"
-          },
-          {
-            "name": "zensical-ui",
-            "purl": "",
-            "version": "0.0.46"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": []
       },
@@ -1446,10 +1263,10 @@
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 12,
+        "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 72
+        "total": 60
       }
     }
   }
