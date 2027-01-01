@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T10:04:01Z",
+  "generated": "2027-01-01T21:10:42Z",
   "image": "zensical",
   "tags": {
     "latest-amd64": {
@@ -940,9 +940,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "0.1.7",
+      "app_version": "0.1.8",
       "arch": "amd64",
-      "generated": "2026-12-31T09:51:55Z",
+      "generated": "2027-01-01T21:09:57Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1189,7 +1189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.0"
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1296,7 +1296,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-markdown",
-            "version": "3.11.4"
+            "version": "3.11.5"
           },
           {
             "licenses": [
@@ -1324,7 +1324,7 @@
               "MIT"
             ],
             "name": "py312-pymdown-extensions",
-            "version": "13.1.2"
+            "version": "14.1"
           },
           {
             "licenses": [
@@ -1345,14 +1345,14 @@
               "MIT"
             ],
             "name": "py312-zensical",
-            "version": "0.1.7"
+            "version": "0.1.8"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-zensical-ui",
-            "version": "0.0.46"
+            "version": "0.0.47"
           },
           {
             "licenses": [
@@ -1392,7 +1392,7 @@
           {
             "name": "markdown",
             "purl": "",
-            "version": "3.11.4"
+            "version": "3.11.5"
           },
           {
             "name": "markupsafe",
@@ -1412,7 +1412,7 @@
           {
             "name": "pymdown-extensions",
             "purl": "",
-            "version": "13.1.2"
+            "version": "14.1"
           },
           {
             "name": "pyyaml",
@@ -1427,12 +1427,12 @@
           {
             "name": "zensical",
             "purl": "",
-            "version": "0.1.7"
+            "version": "0.1.8"
           },
           {
             "name": "zensical-ui",
             "purl": "",
-            "version": "0.0.46"
+            "version": "0.0.47"
           }
         ],
         "ruby": [],
